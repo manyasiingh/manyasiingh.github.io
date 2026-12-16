@@ -163,8 +163,8 @@
     <a href="#top" class="bar-name">Manya Singh</a>
     <div class="right">
       <nav>
-        <a href="#work">Work</a>
         <a href="#publications">Publications</a>
+        <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -208,6 +208,26 @@
     </ol>
   </section>
 
+  <section id="publications">
+    <div class="sec-head"><h2>Publications &amp; manuscripts</h2><a class="sec-note" href="https://scholar.google.com/citations?user=ZmWl90sAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></div>
+    <div class="group">Conference</div>
+    <ul class="pubs">
+      <li class="pub"><a href="https://drive.google.com/file/d/1Tq0XeGBth1C26ZgKqKrfoiSO_RsVuOYH/view?usp=drive_link" target="_blank" rel="noopener">Encoding Articulatory Features in SSL Models for Hindi Dysarthric Speech</a><span class="v">IEEE ISCSLP<small>2026</small></span></li>
+      <li class="pub"><a href="https://rdcu.be/vkohHw7ce3ca" target="_blank" rel="noopener">Prosodic Features for Classification of Normal vs. Dysarthric Speech</a><span class="v">SPECOM<small>2026</small></span></li>
+      <li class="pub"><a href="https://drive.google.com/file/d/1bin2IyRHv_4bttvvTa2CwGOvJWl0WvOo/view?usp=sharing" target="_blank" rel="noopener">Hidden in the Pixels, Lost in the Embedding? Cross-Architecture Probing of Steganographic Detectability</a><span class="v">ICVGIP<small>2026</small></span></li>
+    </ul>
+    <div class="group">Workshop</div>
+    <ul class="pubs">
+      <li class="pub"><span>Articulatory feature encoding in SSL models for Hindi dysarthric speech (extended)</span><span class="v">WiML @ NeurIPS<small>2026</small></span></li>
+    </ul>
+    <div class="group">Under review &amp; manuscripts</div>
+    <ul class="pubs">
+      <li class="pub"><span>Beyond Phone Durations: Interpretable Dysarthria Representation from PPG-DTW Paths</span><span class="v">ICASSP<small>2027 · under review</small></span></li>
+      <li class="pub"><a href="https://github.com/manyasiingh/Evidence-or-Authority-in-Audio-Language-Models/tree/main/paper" target="_blank" rel="noopener">Evidence or Authority? Why Audio-Language Models Change Their Answers</a><span class="v">Audio AI Workshop @ AAAI<small>2027 · under review</small></span></li>
+    </ul>
+    <p class="note">Sole-author: <i>Evidence or Authority?</i> All other papers with Avantika Agarwal and Hemant A. Patil.</p>
+  </section>
+
   <section id="work">
     <div class="sec-head">
       <h2>Selected work</h2>
@@ -222,7 +242,7 @@
     <ul class="work">
 
       <li class="item" data-t="behav interp">
-        <div class="meta mono">2026<span class="venue">AAAI · review</span></div>
+        <div class="meta mono">2027<span class="venue">AAAI workshop · review</span></div>
         <div>
           <h3><a href="https://github.com/manyasiingh/Evidence-or-Authority-in-Audio-Language-Models/tree/main/paper" target="_blank" rel="noopener">Evidence or Authority? Why Audio-Language Models Change Their Answers</a></h3>
           <p class="take">Audio-language models revise answers when a user pushes back, even on silent audio. Their decisions ignore evidence their own probabilities already contain.</p>
@@ -238,6 +258,27 @@
           <div class="row">
             <div class="tags"><span class="tag">Audio-LMs</span><span class="tag">Sycophancy</span><span class="tag">Evaluation</span></div>
             <div class="act"><button class="toggle" aria-expanded="false">Details</button><a href="https://github.com/manyasiingh/Evidence-or-Authority-in-Audio-Language-Models" target="_blank" rel="noopener">Code ↗</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="item" data-t="behav speech">
+        <div class="meta mono">2026<span class="venue">Open source</span></div>
+        <div>
+          <h3><a href="https://github.com/manyasiingh/voice-agent-failure" target="_blank" rel="noopener">Where Does a Hindi–English Voice Agent Break?</a></h3>
+          <p class="take">A voice agent hears numbers almost perfectly, until someone talks in the background on a phone line. Then 1 in 6 phone numbers, IDs and OTPs comes out wrong.</p>
+          <div class="stat">
+            <div><b>~99% → 79%</b>numbers exact, clean vs phone + noise</div>
+            <div><b>191</b>clips, 110 speakers</div>
+          </div>
+          <div class="more"><div><ul>
+            <li>Built on Sarvam's STT, LLM and TTS; real Hindi speech from Lahaja under clean, babble (5 dB SNR), simulated phone-line (8 kHz G.711) and combined conditions.</li>
+            <li>Every failure traced to its layer: speech-to-text, the LLM, or text-to-speech. The LLM's own noise floor was measured first, so its randomness isn't blamed on STT.</li>
+            <li>A failure WER can't see: written-form conversion turns the idiom "नौ दो ग्यारह" ("ran off") into "9211" in every condition, even clean audio.</li>
+          </ul></div></div>
+          <div class="row">
+            <div class="tags"><span class="tag">Voice agents</span><span class="tag">Robustness</span><span class="tag">Failure analysis</span></div>
+            <div class="act"><button class="toggle" aria-expanded="false">Details</button><a href="https://github.com/manyasiingh/voice-agent-failure" target="_blank" rel="noopener">Code ↗</a></div>
           </div>
         </div>
       </li>
@@ -346,25 +387,6 @@
     <p class="note">Also on GitHub: <a href="https://github.com/manyasiingh/FastSpeech_Implementation" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line)">FastSpeech2 text-to-speech for English and Telugu</a>.</p>
   </section>
 
-  <section id="publications">
-    <div class="sec-head"><h2>Publications</h2><a class="sec-note" href="https://scholar.google.com/citations?user=ZmWl90sAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></div>
-    <div class="group">Conference</div>
-    <ul class="pubs">
-      <li class="pub"><a href="https://openreview.net/forum?id=4yAfaapa04" target="_blank" rel="noopener">Encoding Articulatory Features in SSL Models for Hindi Dysarthric Speech</a><span class="v">IEEE ISCSLP<small>2026</small></span></li>
-      <li class="pub"><a href="https://rdcu.be/vkohHw7ce3ca" target="_blank" rel="noopener">Prosodic Features for Classification of Normal vs. Dysarthric Speech</a><span class="v">SPECOM<small>2026</small></span></li>
-      <li class="pub"><a href="https://openreview.net/forum?id=zPqv2uwfXN" target="_blank" rel="noopener">Hidden in the Pixels, Lost in the Embedding? Cross-Architecture Probing of Steganographic Detectability</a><span class="v">ICVGIP<small>2026</small></span></li>
-    </ul>
-    <div class="group">Workshop</div>
-    <ul class="pubs">
-      <li class="pub"><span>Articulatory feature encoding in SSL models for Hindi dysarthric speech (extended)</span><span class="v">WiML @ NeurIPS<small>2026</small></span></li>
-    </ul>
-    <div class="group">Under review &amp; manuscripts</div>
-    <ul class="pubs">
-      <li class="pub"><span>Beyond Phone Durations: Interpretable Dysarthria Representation from PPG-DTW Paths</span><span class="v">ICASSP<small>2027</small></span></li>
-      <li class="pub"><a href="https://github.com/manyasiingh/Evidence-or-Authority-in-Audio-Language-Models/tree/main/paper" target="_blank" rel="noopener">Evidence or Authority? Why Audio-Language Models Change Their Answers</a><span class="v">AAAI<small>2027</small></span></li>
-      <li class="pub"><a href="https://github.com/manyasiingh/Sound-Symbolism_Speech/blob/main/paper/main.pdf" target="_blank" rel="noopener">Pretraining Flips the Bouba/Kiki Cue: Speech Encoders Make Vowels, Not Consonants, the Most Salient Roundness Signal</a><span class="v">Manuscript<small>2026</small></span></li>
-    </ul>
-  </section>
 
   <section id="experience">
     <div class="sec-head"><h2>Experience</h2></div>
@@ -420,7 +442,7 @@
     <div class="sec-head"><h2>Toolkit</h2></div>
     <div class="skills">
       <div><span>Speech</span><span>ASR, TTS, SSL representations, multilingual &amp; low-resource speech, phonetic and prosodic analysis</span></div>
-      <div><span>Models</span><span>Whisper, wav2vec 2.0, WavLM, XLS-R, IndicWav2Vec, audio-language models, LoRA/PEFT</span></div>
+      <div><span>Models</span><span>Whisper, wav2vec 2.0, WavLM, XLS-R, IndicWav2Vec, audio-language models, voice-agent pipelines (STT → LLM → TTS), LoRA/PEFT</span></div>
       <div><span>Methods</span><span>Linear probing, phonetic posteriorgrams, DTW, bootstrap CIs, permutation tests, error analysis</span></div>
       <div><span>Tools</span><span>Python, PyTorch, Hugging Face, scikit-learn, XGBoost, SQL, Modal, Power BI, Git</span></div>
     </div>
